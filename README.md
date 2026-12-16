@@ -55,7 +55,7 @@ A modern movie application built with React Native and Expo, showcasing various 
 1. Clone the repository:
 ```bash
 git clone https://github.com/atul-dhital/Movieapp/
-cd rn-movie-app
+cd Movieapp
 ```
 
 2. Install dependencies:
@@ -65,14 +65,16 @@ npm install
 yarn install
 ```
 
-3. Start the development server:
+3. Copy `.env.example` to `.env` and configure your own development values. `EXPO_PUBLIC_` values are included in the client bundle; place any private provider credentials behind a server-side API instead. Treat previously committed values as exposed and rotate/restrict them before production use.
+
+4. Start the development server:
 ```bash
 npm start
 # or
 yarn start
 ```
 
-4. Run on your preferred platform:
+5. Run on your preferred platform:
 - Press `i` for iOS simulator
 - Press `a` for Android emulator
 - Scan QR code with Expo Go app on your physical device
