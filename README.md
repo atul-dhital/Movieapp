@@ -119,3 +119,5 @@ This project is open source and available under the [MIT License](LICENSE).
 - [React Native](https://reactnative.dev/)
 - [NativeWind](https://www.nativewind.dev/)
 - [React Navigation](https://reactnavigation.org/)
+
+**Last Updated:** 2026-12-18
