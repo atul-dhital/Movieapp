@@ -39,3 +39,8 @@ app-example
 
 # vscode
 .vscode
+
+# Local environment overrides
+.env
+.env.*
+!.env.example

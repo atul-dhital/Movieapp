@@ -48,7 +48,10 @@ export const fetchMovies = async ({
       return fetch(endpoint, {
         method: "GET",
         headers: TMDB_CONFIG.headers,
-      }).then(res => res.json());
+      }).then(res => {
+        if (!res.ok) throw new Error(`Failed to fetch movies: ${res.status}`);
+        return res.json();
+      });
     });
 
     const results = await Promise.all(pagePromises);

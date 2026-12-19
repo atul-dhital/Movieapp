@@ -26,12 +26,14 @@ const Search = () => {
   ]);
 
   const {
-    data: movies = [],
+    data: moviePage,
     loading,
     error,
     refetch: loadMovies,
     reset,
   } = useFetch(() => fetchMovies({ query: searchQuery }), false);
+
+  const movies = moviePage?.results ?? [];
 
   useEffect(() => {
     loadRecentSearches();
